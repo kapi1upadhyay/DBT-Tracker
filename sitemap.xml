@@ -1,54 +1,154 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url><loc>https://dbttrackerindia.pages.dev/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/about/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/privacy/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/pfms/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/pm-kisan/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/scholarships/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/pmay-urban/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/crop-insurance/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/ujjwala/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/bihar-rtps/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/kerala-edistrict/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/odisha-scholarship/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/up-kanya-sumangala/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/wb-svmcm/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/eshram/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/jan-dhan/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/digilocker/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/myscheme/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/pmsby/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/missing-instalment/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/payment-pending/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/credit-missing/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/scholarship-delay/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/pm-kisan-registration-number/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/aadhaar-bank-seeding/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/en/nsp-otr-login/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/about/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/privacy/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/pfms/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/pm-kisan/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/scholarships/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/pmay-urban/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/crop-insurance/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/ujjwala/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/bihar-rtps/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/kerala-edistrict/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/odisha-scholarship/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/up-kanya-sumangala/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/wb-svmcm/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/eshram/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/jan-dhan/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/digilocker/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/myscheme/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/pmsby/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/missing-instalment/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/payment-pending/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/credit-missing/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/scholarship-delay/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/pm-kisan-registration-number/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/aadhaar-bank-seeding/</loc></url>
-<url><loc>https://dbttrackerindia.pages.dev/hi/nsp-otr-login/</loc></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/about/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/about/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/about/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/privacy/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/privacy/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/pfms/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pfms/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pfms/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/pm-kisan/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pm-kisan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pm-kisan/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/scholarships/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/scholarships/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/scholarships/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/pmay-urban/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pmay-urban/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pmay-urban/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/crop-insurance/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/crop-insurance/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/crop-insurance/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/ujjwala/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/ujjwala/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/ujjwala/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/bihar-rtps/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/bihar-rtps/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/bihar-rtps/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/kerala-edistrict/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/kerala-edistrict/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/kerala-edistrict/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/odisha-scholarship/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/odisha-scholarship/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/odisha-scholarship/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/up-kanya-sumangala/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/up-kanya-sumangala/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/up-kanya-sumangala/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/wb-svmcm/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/wb-svmcm/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/wb-svmcm/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/eshram/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/eshram/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/eshram/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/jan-dhan/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/jan-dhan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/jan-dhan/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/digilocker/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/digilocker/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/digilocker/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/myscheme/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/myscheme/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/myscheme/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/pmsby/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pmsby/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pmsby/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/missing-instalment/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/missing-instalment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/missing-instalment/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/payment-pending/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/payment-pending/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/payment-pending/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/credit-missing/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/credit-missing/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/credit-missing/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/scholarship-delay/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/scholarship-delay/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/scholarship-delay/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/pm-kisan-registration-number/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pm-kisan-registration-number/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pm-kisan-registration-number/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/aadhaar-bank-seeding/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/aadhaar-bank-seeding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/aadhaar-bank-seeding/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/en/nsp-otr-login/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/nsp-otr-login/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/nsp-otr-login/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/about/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/about/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/about/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/privacy/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/privacy/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/privacy/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/pfms/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pfms/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pfms/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/pm-kisan/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pm-kisan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pm-kisan/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/scholarships/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/scholarships/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/scholarships/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/pmay-urban/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pmay-urban/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pmay-urban/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/crop-insurance/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/crop-insurance/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/crop-insurance/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/ujjwala/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/ujjwala/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/ujjwala/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/bihar-rtps/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/bihar-rtps/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/bihar-rtps/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/kerala-edistrict/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/kerala-edistrict/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/kerala-edistrict/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/odisha-scholarship/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/odisha-scholarship/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/odisha-scholarship/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/up-kanya-sumangala/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/up-kanya-sumangala/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/up-kanya-sumangala/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/wb-svmcm/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/wb-svmcm/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/wb-svmcm/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/eshram/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/eshram/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/eshram/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/jan-dhan/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/jan-dhan/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/jan-dhan/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/digilocker/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/digilocker/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/digilocker/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/myscheme/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/myscheme/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/myscheme/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/pmsby/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pmsby/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pmsby/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/missing-instalment/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/missing-instalment/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/missing-instalment/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/payment-pending/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/payment-pending/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/payment-pending/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/credit-missing/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/credit-missing/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/credit-missing/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/scholarship-delay/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/scholarship-delay/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/scholarship-delay/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/pm-kisan-registration-number/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/pm-kisan-registration-number/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/pm-kisan-registration-number/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/aadhaar-bank-seeding/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/aadhaar-bank-seeding/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/aadhaar-bank-seeding/"/></url>
+<url><loc>https://dbttrackerindia.pages.dev/hi/nsp-otr-login/</loc>
+  <xhtml:link rel="alternate" hreflang="en" href="https://dbttrackerindia.pages.dev/en/nsp-otr-login/"/>
+  <xhtml:link rel="alternate" hreflang="hi" href="https://dbttrackerindia.pages.dev/hi/nsp-otr-login/"/></url>
 </urlset>

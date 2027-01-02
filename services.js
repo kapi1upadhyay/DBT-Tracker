@@ -56,10 +56,19 @@ const advice=[
 'Compare the city and assessment reference with your acknowledgement. If the programme version differs, ask the municipal office which portal holds the record.|रसीद से शहर और मूल्यांकन संदर्भ मिलाएँ। योजना संस्करण अलग हो तो नगर कार्यालय से सही पोर्टल पूछें।',
 'Match the season, crop and district on the receipt. For damage, report promptly through the official route and retain a separate reporting reference.|रसीद से मौसम, फसल और ज़िला मिलाएँ। नुकसान की सूचना तुरंत सरकारी माध्यम से दें और अलग पावती रखें।',
 'Use the prescribed household declaration. Check the family composition document options on the official page, especially if you moved recently.|निर्धारित पारिवारिक घोषणा का उपयोग करें। हाल में स्थान बदला है तो सरकारी पेज पर परिवार के सदस्यों के प्रमाण के विकल्प देखें।']
+const categoryMeta={
+ 1:{color:'#d8f5ed',icon:'M2 9L12 3L22 9H2M5 12V18M12 12V18M19 12V18M2 21H22'},
+ 2:{color:'#e9f4d6',icon:'M12 22V13Q3 14 3 5Q12 5 12 13Q12 3 21 3Q21 13 12 13'},
+ 3:{color:'#e4ecff',icon:'M2 9L12 4L22 9L12 14Z M6 12V17Q12 21 18 17V12M22 9V16'},
+ 4:{color:'#ffebd8',icon:'M2 11L12 3L22 11M5 9V21H10V14H14V21H19V9'},
+ 5:{color:'#fbe4df',icon:'M12 2Q13 8 7 11Q1 19 12 22Q25 20 17 8L15 12Z'},
+ 6:{color:'#e9e7ff',icon:'M14 2H6V22H18V6Z M14 2V6H18M9 12H15M9 16H13'},
+ 7:{color:'#fff2c9',icon:'M12 2L15 8L22 9L17 14L18 21L12 17.5L6 21L7 14L2 9L9 8Z'}
+}
 const states=Array(6).fill(0)
 for(const [slug,group,state,host,name,goal,tip,steps,problem] of [...additions,...troubleshooting]){
- const sample=services[group===3?2:group===2?1:0]
- services.push([name,goal,host,steps,slug+' '+regions[state],'#e6eff7',sample[6]])
+ const meta=categoryMeta[group]||categoryMeta[1]
+ services.push([name,goal,host,steps,slug+' '+regions[state],meta.color,meta.icon])
  groups.push([group])
  states.push(state)
  slugs.push(slug)

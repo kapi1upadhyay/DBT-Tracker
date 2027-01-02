@@ -10,9 +10,12 @@ function related(slug){
  const group=topics.filter(t=>t.includes(slug)).flatMap(t=>t.filter(x=>x!==slug))
  return [...new Set(group)].slice(0,4)
 }
+function esc(s){
+ return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+}
 function social(title,desc,url,lang){
- return `<meta property="og:title" content="${title}"><meta property="og:description" content="${desc}">
-<meta property="og:url" content="${url}"><meta property="og:site_name" content="DBT Tracker India">
+ return `<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${esc(url)}"><meta property="og:site_name" content="DBT Tracker India">
 <meta property="og:type" content="article"><meta property="og:locale" content="${lang}_IN">
 <meta name="twitter:card" content="summary">`
 }
@@ -20,4 +23,4 @@ function crumb(title,url,base){
  const itemListElement=['DBT Tracker India',title].map((name,i)=>({'@type':'ListItem',position:i+1,name,item:i?url:base+'/'}))
  return '<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement}).replaceAll('<','\\u003c')+'</script>'
 }
-module.exports={related,featured,social,crumb}
+module.exports={related,featured,social,crumb,esc}

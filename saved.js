@@ -3,7 +3,7 @@ const collection=(()=>{
  const read=k=>{
   try{
    const data=JSON.parse((k===recent?sessionStorage:localStorage).getItem(k)||'[]')
-   return data.filter(x=>slugs.includes(x))
+   return Array.isArray(data)?data.filter(x=>slugs.includes(x)):[]
   }catch{return []}
  }
  function write(k,values){
@@ -42,7 +42,7 @@ const collection=(()=>{
   panel.hidden=!saved.length&&!viewed.length
   panel.innerHTML=(saved.length?'<strong>'+(h?'सहेजी गई गाइड':'Your saved guides')+'</strong><div>'+links(saved)+'</div>':'')+
   (viewed.length?'<strong>'+(h?'इस टैब में हाल ही में':'Recently opened in this tab')+'</strong> <button id="forget">'+(h?'साफ़ करें':'Clear')+'</button><div>'+links(viewed)+'</div>':'')
-  if(viewed.length)panel.querySelector('button').onclick=()=>{write(recent,[]);shelf(h)}
+  if(viewed.length)panel.querySelector('#forget').onclick=()=>{write(recent,[]);shelf(h)}
  }
  const tools=document.querySelector('.sharebar')
  if(tools){

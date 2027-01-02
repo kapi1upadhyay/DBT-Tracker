@@ -1,0 +1,10 @@
+{
+  "name": "dbt-tracker-india",
+  "private": true,
+  "description": "Bilingual (English/Hindi) static guide directory for India DBT payments, schemes, and official portals.",
+  "scripts": {
+    "build": "node build.cjs",
+    "check": "node check.cjs",
+    "deploy": "sh deploy.sh"
+  }
+}
